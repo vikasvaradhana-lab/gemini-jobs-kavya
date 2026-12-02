@@ -3,92 +3,92 @@
     "germany": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
       "contentHash": "d751713988987e9331980363e24189ce"
     },
     "medicon": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "96acdb51c758be743ed8368980d860cc"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "4c5cba49c9aa52c3ebd588d91e5f9e0b"
     },
     "finland": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "3e6eb0160396a5a41e4f1e010a277c9e"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "d2e6b80e9d19415a4cd083239f18a7be"
     },
     "danish": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "6bdc14c327a4a5143ccffa1626f402f2"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "2803edaa0883f1b0bd57b3b50ab46833"
     },
     "nature": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
       "contentHash": "d751713988987e9331980363e24189ce"
     },
     "dutch": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "78f68967e0d0feacaf230a0ba180a73f"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "23f97304b5160600b429a3794ae796a2"
     },
     "norway": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "7d384c3cb9fdc2a381228fdee75727dd"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "784ee6f69b53a09c4cf1650face63125"
     },
     "uk": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "9c77ed6e2a5e0818debab10c7b38f2fb"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "3105a286030003307494b8798c0d7f87"
     },
     "leibniz": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "2bce7d2e994d4d37a5f18372fdffc21a"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "f7722ecaeefdf4203ae2b3ffef26c5c3"
     },
     "switzerland": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "9f9f284931ef26ccf3e81b7f4841b423"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "f9183905246dd8690704f05f71ee44b8"
     },
     "swedish": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "59eadb2fe8b29d88a3fed739060d83ce"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "9575451f51c5b16564f6d8bd8ce340ad"
     },
     "austria": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "ca78912b95ecb992a69507d512344de6"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "125f5b432f8b9bc539a8ceb8dacec0b4"
     },
     "epfl": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "67fee0860562d34dff2e055fec8ab4e6"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "e9106e313beb20a099d3f210e4b71cfb"
     },
     "academics": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "b22de8c16e6aa7bfe67c5207a20eacac"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "f8d3af43a7e2b345cb7f104ed75f76a7"
     },
     "industry": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-11-30T20:55:50.897Z",
-      "contentHash": "08ac46f130e60490d299729fef791ebc"
+      "lastSuccess": "2026-12-02T05:30:19.872Z",
+      "contentHash": "d78d8547eedfcdfd42ac9563cc51e33d"
     }
   }
 }
