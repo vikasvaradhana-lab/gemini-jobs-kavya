@@ -3,92 +3,92 @@
     "germany": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
       "contentHash": "d751713988987e9331980363e24189ce"
     },
     "medicon": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
       "contentHash": "2ca5f964b732b67460404fae25cc944a"
     },
     "finland": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "1c384b9c65d8a9eb9fddedbf8abbf051"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "960a557c3a07039f3b6ad68e7f927be5"
     },
     "danish": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "f202befcac06ebaa750f409379c4093f"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "885ec816a5b067df75bf6460d91e92bc"
     },
     "nature": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
       "contentHash": "d751713988987e9331980363e24189ce"
     },
     "dutch": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "bfdc9689e1ec59f4c14f1433509de73d"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "2ad98b3d59eacbfc26cbbb54a5fcc70f"
     },
     "norway": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "6e740dca17879033cd9ea53bed2a66bf"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "d0f1748acdb9ffba2b81692fc5c34946"
     },
     "uk": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "4f8615bb31ac142b4df5e2f671dc01a5"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "1cc92acab795c5cd5fc2aede25701f71"
     },
     "leibniz": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "ab990ec094259d0330c5178cc6e6ea7e"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "f0ebaf98c181c149fdc91f6f01480618"
     },
     "switzerland": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "662823058b27dfc1a774b53186248bc7"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "4d8962ff18ed7c8e8bcb54bd458d52f3"
     },
     "swedish": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "0a1d898e7f704ae3840f107d8d232413"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "b976881e0d1020f72646f2861dc7e0e7"
     },
     "austria": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "9829a096d9e8501f31b4e249e0159a15"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "c324fa1b4eee49818b9e2a2b1886271e"
     },
     "epfl": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "d796e421a2794b6024591a4ac35e8198"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "e23a7e1fd2d87c175db7f0998122b9d9"
     },
     "academics": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "97ba2c55483f640822bad8e1ad965a6a"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "c25e98f9e18cc256919104283a2910bf"
     },
     "industry": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-17T14:56:01.190Z",
-      "contentHash": "5968677c2a2e8b112c83880646b565f1"
+      "lastSuccess": "2026-12-18T14:46:01.599Z",
+      "contentHash": "7887014f6be3331d1bd9cfb7d1b11ea1"
     }
   }
 }
