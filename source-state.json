@@ -3,92 +3,92 @@
     "germany": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
       "contentHash": "d751713988987e9331980363e24189ce"
     },
     "medicon": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
       "contentHash": "8592152c7841adff542264fd6e095846"
     },
     "finland": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
-      "contentHash": "a36baf2a2ec432780ed2446e29d7d6e2"
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
+      "contentHash": "533d668bbfbbf0f0c66db0258897c095"
     },
     "danish": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
       "contentHash": "46a254d68fec849a72aba2bb3758bee6"
     },
     "nature": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
       "contentHash": "d751713988987e9331980363e24189ce"
     },
     "dutch": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
       "contentHash": "d751713988987e9331980363e24189ce"
     },
     "norway": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
-      "contentHash": "ecce02b63856d9e9f5a85f1b2d9a6456"
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
+      "contentHash": "de785d94a2588c9003502ee7ae683a67"
     },
     "uk": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
-      "contentHash": "b4c430da964e956ece3ff26566ac523b"
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
+      "contentHash": "7acd9dec39b467acbfad2ce042d3cc2a"
     },
     "leibniz": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
       "contentHash": "77dc6eb7995a805a08b626e2108931bb"
     },
     "switzerland": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
-      "contentHash": "e5d039653a81dcf8379dc8049fe412e1"
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
+      "contentHash": "96beea2c203d275382af9895158eb557"
     },
     "swedish": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
-      "contentHash": "e571b37ac80a6f310d1e6302dcdcc65a"
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
+      "contentHash": "60204475b90dc16b795567ff9cdd7506"
     },
     "austria": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
-      "contentHash": "a0767f973193404cc52ed709f255117c"
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
+      "contentHash": "dcf351f64b38017d0529ba1d67ff927d"
     },
     "epfl": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
-      "contentHash": "05fb67cd8dc676ba5c35172ac5ecbcf6"
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
+      "contentHash": "7c99a7af05dc78d1714c40d490664e4b"
     },
     "academics": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
-      "contentHash": "3ed52e8108d4796824d4ae071cba974b"
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
+      "contentHash": "fb09b15942b7685bdf3b92d828f1f3f0"
     },
     "industry": {
       "status": "healthy",
       "consecutiveErrors": 0,
-      "lastSuccess": "2026-12-29T16:17:03.727Z",
-      "contentHash": "076ece9e5cdfe3a79c7462911a321475"
+      "lastSuccess": "2026-12-30T16:04:15.930Z",
+      "contentHash": "323b527fce67c1b35a735f0392889a97"
     }
   }
 }
